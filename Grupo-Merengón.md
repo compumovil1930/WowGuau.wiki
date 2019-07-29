@@ -7,5 +7,6 @@ Somos un grupo de estudiantes de la carrera de Ingenieria de Sistemas de la Pont
 
 > **Diagrama Casos de Uso**
 
+![image](https://user-images.githubusercontent.com/53346852/62062403-91ebe700-b1ee-11e9-8ad8-70363b9d85fd.png)
 
 > **Diagrama de Clases**
