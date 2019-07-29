@@ -5,6 +5,6 @@ Somos un grupo de estudiantes de la carrera de Ingenieria de Sistemas de la Pont
 
 **Entregables**
 
-[./Entregables](https://github.com/compumovil1930/WowGuau/wiki/Entregables)
+[./papitoelmamito](https://github.com/compumovil1930/WowGuau/wiki/Entregables)
 
 > **Diagrama de Clases**
