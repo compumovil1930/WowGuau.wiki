@@ -5,8 +5,6 @@ Somos un grupo de estudiantes de la carrera de Ingenieria de Sistemas de la Pont
 
 **Entregables**
 
-> **Diagrama Casos de Uso**
 
-![image](https://user-images.githubusercontent.com/53346852/62062697-23f3ef80-b1ef-11e9-9afc-1d787d4a5015.png)
 
 > **Diagrama de Clases**
