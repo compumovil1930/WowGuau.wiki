@@ -1,6 +1,8 @@
 **Juan Pablo Rodríguez**
 
-Estudiante bogotano de noveno semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana, 
+![image](https://user-images.githubusercontent.com/53346852/62066896-168f3300-b1f8-11e9-9295-8406a8c13c35.png)
+
+Estudiante de noveno semestre de Ingeniería de Sistemas de la Pontifica Universidad Javeriana, con enfásis en Computación Gráfica y Desarrollo de software. 
 
 **Lina Marcela Varón**
 
