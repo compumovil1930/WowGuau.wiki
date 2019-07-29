@@ -5,6 +5,6 @@ Somos un grupo de estudiantes de la carrera de Ingenieria de Sistemas de la Pont
 
 **Entregables**
 
-
+[./Entregables]()
 
 > **Diagrama de Clases**
