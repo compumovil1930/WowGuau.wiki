@@ -5,7 +5,7 @@ Somos un grupo de estudiantes de la carrera de Ingenieria de Sistemas de la Pont
 
 ### **Integrantes**
 
->[Integrantes del grupo]()
+>[Integrantes del grupo](https://github.com/compumovil1930/WowGuau/wiki/Integrantes-del-Grupo)
 
 ### **Entregables**
 
