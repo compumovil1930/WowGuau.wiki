@@ -1,9 +1,9 @@
+**Juan Pablo Rodríguez**
 
+**Lina Marcela Varón**
 
-**Nuestros integrantes son:**
+**Karen Juliana Celis**
 
-* Juan Pablo Rodríguez
-* Lina Marcela Varón
-* Karen Juliana Celis
-* Oscar Fonseca
-* Miguel Ángel Páez
+**Oscar Fonseca**
+
+**Miguel Ángel Páez**
