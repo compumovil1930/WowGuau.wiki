@@ -18,4 +18,6 @@ Estudiante de octavo semestre de Ingeniería de Sistemas, con énfasis en Sistem
 
 **Oscar Fonseca**
 
+Estudiante de octavo semestre de Ingeniería de Sistemas de la Pontifica Universidad Javeriana, con enfásis en Construcción de Software y Computación Gráfica.
+
 **Miguel Ángel Páez**
