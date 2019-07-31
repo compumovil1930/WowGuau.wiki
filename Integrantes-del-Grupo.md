@@ -23,3 +23,8 @@ Estudiante de octavo semestre de Ingeniería de Sistemas, con énfasis en Sistem
 Estudiante de octavo semestre de Ingeniería de Sistemas de la Pontifica Universidad Javeriana, con énfasis en Construcción de Software y Computación Gráfica.
 
 **Miguel Ángel Páez**
+
+![image]
+(https://avatars3.githubusercontent.com/u/32583183?s=400&v=4)
+
+Estudiante de noveno semestre de Ingeniería de Sistemas de la Pontificia Universidad Javeriana, con énfasis en Redes y Sistemas Distribuidos y Sistemas de Información
