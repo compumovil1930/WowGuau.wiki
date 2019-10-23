@@ -46,7 +46,7 @@
 
 ![image](https://github.com/MiguelAPaez/Imagenes/blob/master/Finalizar%20paseo.PNG)
 
-# |3. Gestión mascota #
+# 13. Gestión mascota #
 
 ![image](https://github.com/MiguelAPaez/Imagenes/blob/master/Gesti%C3%B3n%20Mascota.PNG)
 
