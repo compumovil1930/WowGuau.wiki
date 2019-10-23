@@ -1,1 +1,1 @@
-![Diagrama de navegación](https://user-images.githubusercontent.com/53346852/63866307-a0a5f500-c978-11e9-83be-83355e50e93c.png)
+![Diagrama de navegación](https://github.com/MiguelAPaez/Imagenes/blob/master/Diagrama%20de%20navegaci%C3%B3n(mockups).png)
